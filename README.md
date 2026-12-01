@@ -7,6 +7,8 @@
 
 https://www.mediafire.com/file/jcloxryyzmhv8cv/d2ep191126.zip/file
 
+исправил иллюзии морфа 01.12.26, скачать: https://www.mediafire.com/file/vwcwflachw78ei6/d2ep011226.zip/file
+
 ​если закачка с меги не начинается, тогда включи впн;
 1) ВБЕ (видит враг) загорается красный круг;
 2) бара = синий круг
