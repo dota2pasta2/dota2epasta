@@ -10,7 +10,7 @@
 
 Это екстернал, только чтение;
 
-скачать: https://www.mediafire.com/file/iqfibd10t1cenrt/d2ep131226.zip/file
+скачать: https://www.mediafire.com/file/dd5vu3ff15fblfq/d2ep131226.zip/file
 
 ​если закачка не начинается, тогда включи впн;
 1) ВБЕ (видит враг) загорается красный круг;
